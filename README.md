@@ -1,5 +1,12 @@
 # Okta 01 — Un presidente, unos privilegios y un Cuqui descontrolado
 
+## Resumen
+
+- **Problema:** Los grupos se actualizaban a mano y algunos usuarios conservaban accesos de su cargo anterior.
+- **Solución:** Reglas de grupo de Okta que añaden y retiran usuarios según un atributo de su perfil.
+- **Resultado:** Al cambiar el cargo, Okta actualizó el grupo sin intervención manual. Los cambios quedaron registrados en System Log.
+- **Límites:** Las reglas no impiden que dos usuarios tengan el mismo cargo. Hay que controlar quién puede cambiar ese atributo.
+
 ## 1. Descripción del proyecto
 
 Este laboratorio está inspirado en el 2x01 de *La que se avecina*: **«Un soltero, un yogur con fibra y un nuevo presidente»**.
